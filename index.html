@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="AI Nexus — aqlli ish maydoni.">
+  <title>AI Nexus — Intelligent Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark"><i></i><i></i><i></i></span> AI <b>NEXUS</b></a>
+    <div class="workspace"><span class="workspace-logo">N</span><span><b>Personal workspace</b><small>Free plan</small></span><span class="chevron">⌄</span></div>
+    <p class="nav-caption">WORKSPACE</p>
+    <nav class="nav">
+      <button class="nav-link active" data-view="overview"><span>⌂</span> Overview</button>
+      <button class="nav-link" data-view="chat"><span>✧</span> AI Assistant <em>NEW</em></button>
+      <button class="nav-link" data-view="tasks"><span>◷</span> Task Manager</button>
+      <button class="nav-link" data-view="notes"><span>▤</span> Smart Notes</button>
+      <button class="nav-link" data-view="translator"><span>文</span> Translator</button>
+      <button class="nav-link" data-view="studio"><span>✺</span> Creative Studio</button>
+      <p class="nav-caption nav-gap">MANAGEMENT</p>
+      <button class="nav-link" data-view="documents"><span>▣</span> Documents</button>
+      <button class="nav-link" data-view="analytics"><span>⌁</span> Analytics</button>
+      <button class="nav-link" data-view="settings"><span>⚙</span> Settings</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="upgrade"><span>✦</span><b>Unlock your potential</b><p>Upgrade your workspace and do more with AI.</p><button id="upgradeBtn">Explore plans <span>↗</span></button></div>
+      <div class="profile"><div class="avatar">S</div><div><b>Shaxsiy profil</b><small>Free account</small></div><span class="dots">···</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb-wrap"><button class="mobile-menu" id="mobileMenu" aria-label="Menyu">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbName">Overview</b></div></div>
+      <div class="top-actions"><span class="system-status"><i></i> All systems operational</span><button class="icon-btn" id="themeToggle" title="Theme">☼</button><button class="icon-btn" id="noticeBtn" title="Notifications">♧</button><div class="avatar small-avatar">S</div></div>
+    </header>
+
+    <section class="view active" id="view-overview">
+      <div class="welcome"><div><div class="eyebrow"> <i></i> YOUR INTELLIGENT WORKSPACE</div><h1>Good afternoon, <span>Shaxzod.</span></h1><p class="muted">Bugun qanday ajoyib ish qilamiz?</p></div><div class="date-chip" id="dateChip">📅 Bugun</div></div>
+      <div class="hero">
+        <div class="hero-grid"></div><div class="hero-copy"><div class="hero-label">✦ AI NEXUS INTELLIGENCE</div><h2>Ideas into action.<br><span>Powered by intelligence.</span></h2><p>Fikrlaringizni rejalarga, rejalaringizni natijalarga aylantiring. Barcha aqlli vositalar bir joyda.</p><button class="primary-btn" data-go="chat">Start a conversation <span>↗</span></button></div>
+        <div class="hero-art"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit orbit-3"></div><div class="nexus-core"><span>✧</span></div><small class="float-tag tag-top">✦ AI POWERED</small><small class="float-tag tag-bottom">∞ POSSIBILITIES</small></div>
+      </div>
+      <div class="section-head"><div><h3>Your workspace</h3><p>Har bir vazifa uchun kerakli vosita.</p></div><button class="text-btn" data-go="analytics">View activity →</button></div>
+      <div class="tools-grid">
+        <button class="tool-card featured" data-go="chat"><span class="tool-icon">✧</span><span class="card-arrow">↗</span><b>AI Assistant</b><p>G‘oyalar, savollar va murakkab vazifalar uchun aqlli yordamchi.</p><small><i></i> READY TO USE</small></button>
+        <button class="tool-card" data-go="tasks"><span class="tool-icon violet">◷</span><span class="card-arrow">↗</span><b>Task Manager</b><p>Maqsadlaringizni tartibga soling va bajarilishini kuzating.</p><small>PRODUCTIVITY</small></button>
+        <button class="tool-card" data-go="notes"><span class="tool-icon blue">▤</span><span class="card-arrow">↗</span><b>Smart Notes</b><p>Fikrlarni saqlang, tahrirlang va muhimlarini yo‘qotmang.</p><small>KNOWLEDGE</small></button>
+        <button class="tool-card" data-go="translator"><span class="tool-icon orange">文</span><span class="card-arrow">↗</span><b>Translator</b><p>Matnlarni qulay interfeysda tarjimaga tayyorlang.</p><small>LANGUAGES</small></button>
+      </div>
+      <div class="bottom-grid">
+        <div class="panel"><div class="panel-head"><div><h3>Recent activity</h3><p>Workspace ichidagi so‘nggi harakatlar</p></div><span class="live">● LIVE</span></div><div id="activityList" class="activity-list"><div class="activity"><span class="activity-icon">✧</span><div><b>AI Workspace tayyor</b><small>Platforma muvaffaqiyatli ishga tushdi</small></div><time>Now</time></div></div></div>
+        <div class="panel focus-panel"><div class="panel-head"><div><h3>Daily focus</h3><p>Bugungi unumdorlik</p></div><b id="focusPercent" class="focus-percent">0%</b></div><div class="progress"><i id="focusBar"></i></div><div class="focus-foot"><span id="focusCount">0 / 0 tasks completed</span><span>Keep going ✦</span></div></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-chat">
+      <div class="page-head"><div><div class="eyebrow"><i></i> NEXUS INTELLIGENCE</div><h1>AI <span>Assistant</span></h1><p class="muted">Savollaringizga javob oling va yangi g‘oyalarni kashf eting.</p></div><span class="model-pill"><i></i> Nexus Demo Model</span></div>
+      <div class="chat-layout"><div class="panel chat-panel"><div class="chat-top"><div class="assistant-id"><div class="ai-avatar">✧</div><div><b>Nexus Assistant</b><small><i></i> Online · Demo mode</small></div></div><button class="text-btn" id="clearChat">Clear chat ↺</button></div><div class="messages" id="messages"><div class="message assistant"><div class="message-avatar">✧</div><div><b>Nexus Assistant</b><p>Salom, Shaxzod! 👋 Men Nexus — sizning aqlli ish yordamchingizman. Bugun qanday masalada yordam beray?</p><small>Just now</small></div></div><div class="suggestions"><span>TRY ASKING</span><div><button data-prompt="Menga zamonaviy sayt uchun 5 ta g‘oya ber">💡 Sayt g‘oyalari</button><button data-prompt="Bugungi kunim uchun samarali reja tuz">✦ Kunlik reja</button><button data-prompt="JavaScriptni o‘rganish rejasini tuz">⌘ JavaScript</button></div></div></div><form class="composer" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Nexus’dan biror narsa so‘rang..." aria-label="Xabar"></textarea><div><small>Enter to send · Demo javoblar</small><button class="send-btn" aria-label="Yuborish">↑</button></div></form></div><aside class="panel chat-aside"><span class="aside-label">QUICK ACCESS</span><button class="quick-link" data-go="tasks"><span>◷</span><div><b>Plan my day</b><small>Vazifalarni rejalash</small></div>↗</button><button class="quick-link" data-go="notes"><span>▤</span><div><b>Write a note</b><small>Yangi qayd yaratish</small></div>↗</button><div class="tip"><b>✦ DAILY TIP</b><p>“Katta natijalar kichik, muntazam qadamlardan boshlanadi.”</p><small>— Nexus Insight</small></div></aside></div>
+    </section>
+
+    <section class="view" id="view-tasks">
+      <div class="page-head"><div><div class="eyebrow"><i></i> STAY PRODUCTIVE</div><h1>Task <span>Manager</span></h1><p class="muted">Rejalaringizni boshqaring va maqsadlaringizga yaqinlashing.</p></div><button class="primary-btn" id="focusTaskInput">＋ Add new task</button></div>
+      <div class="stats-grid"><div class="stat"><small>TOTAL TASKS</small><b id="totalTasks">0</b><span>All your tasks</span></div><div class="stat"><small>COMPLETED</small><b id="completedTasks">0</b><span>Great progress ✦</span></div><div class="stat"><small>IN PROGRESS</small><b id="pendingTasks">0</b><span>Keep it up</span></div></div>
+      <div class="panel task-panel"><div class="panel-head"><div><h3>My tasks</h3><p>Vazifalar ro‘yxati</p></div><div class="filters"><button class="selected" data-filter="all">All</button><button data-filter="active">Active</button><button data-filter="done">Done</button></div></div><form class="task-form" id="taskForm"><input id="taskInput" placeholder="Yangi vazifani kiriting..." maxlength="100" required><select id="taskPriority"><option>Normal</option><option>High</option><option>Low</option></select><button class="primary-btn">Add task +</button></form><div id="taskList" class="task-list"></div></div>
+    </section>
+
+    <section class="view" id="view-notes">
+      <div class="page-head"><div><div class="eyebrow"><i></i> YOUR KNOWLEDGE SPACE</div><h1>Smart <span>Notes</span></h1><p class="muted">Muhim fikrlar va g‘oyalarni bir joyda saqlang.</p></div><button class="primary-btn" id="newNote">＋ New note</button></div>
+      <div class="notes-layout"><div class="panel notes-list-panel"><div class="panel-head"><div><h3>All notes</h3><p id="noteCount">0 saved notes</p></div></div><div id="notesList" class="notes-list"></div></div><div class="panel note-editor"><div class="editor-head"><span id="editorStatus">NEW NOTE</span><button class="text-btn" id="deleteNote">Delete note</button></div><input id="noteTitle" class="note-title" placeholder="Untitled note..." maxlength="80"><textarea id="noteContent" class="note-content" placeholder="Fikrlaringizni shu yerga yozing..."></textarea><div class="editor-foot"><small>✦ Changes are saved locally</small><button class="primary-btn" id="saveNote">Save note</button></div></div></div>
+    </section>
+
+    <section class="view" id="view-translator">
+      <div class="page-head"><div><div class="eyebrow"><i></i> BREAK LANGUAGE BARRIERS</div><h1>Smart <span>Translator</span></h1><p class="muted">Matnni kiriting va tarjima jarayonini boshqaring.</p></div></div>
+      <div class="panel translator"><div class="translate-box"><label>FROM <select id="fromLang"><option>Uzbek</option><option>English</option><option>Russian</option><option>Turkish</option></select></label><textarea id="sourceText" placeholder="Tarjima qilinadigan matnni kiriting..."></textarea><small id="sourceCount">0 characters</small></div><button class="swap" id="swapLang" title="Tillarni almashtirish">⇄</button><div class="translate-box"><label>TO <select id="toLang"><option>English</option><option>Uzbek</option><option>Russian</option><option>Turkish</option></select></label><textarea id="translatedText" placeholder="Tarjima natijasi..." readonly></textarea><small><button class="copy-btn" id="copyTranslation">Copy result ⧉</button></small></div><div class="translator-foot"><span>Demo rejim: haqiqiy tarjima uchun API ulash kerak.</span><button class="primary-btn" id="translateBtn">Translate ✦</button></div></div>
+    </section>
+
+    <section class="view" id="view-studio">
+      <div class="page-head"><div><div class="eyebrow"><i></i> CREATE WITHOUT LIMITS</div><h1>Creative <span>Studio</span></h1><p class="muted">Ijodiy g‘oyalaringizni promptlar orqali shakllantiring.</p></div></div>
+      <div class="studio-grid"><div class="panel studio-form"><div class="panel-head"><div><h3>Prompt builder</h3><p>Yaratmoqchi bo‘lgan vizualingizni tasvirlang.</p></div><span class="studio-symbol">✧</span></div><label for="imagePrompt">YOUR PROMPT</label><textarea id="imagePrompt" placeholder="Masalan: Futuristic city at sunset, cinematic lighting..."></textarea><label for="artStyle">ART STYLE</label><select id="artStyle"><option>Digital art</option><option>Photorealistic</option><option>3D render</option><option>Minimalist</option><option>Anime</option></select><button class="primary-btn full" id="generatePrompt">Generate prompt ✦</button><p class="hint">Bu prompt builder demo. Rasm generatsiyasi uchun alohida AI image API kerak.</p></div><div class="panel studio-preview"><div class="preview-orb">✧</div><span class="aside-label">CREATIVE CANVAS</span><h3>Your next big idea<br>starts here.</h3><p>Describe your imagination. Let technology help you shape it.</p><div class="output" id="promptOutput">Your generated prompt will appear here.</div><button class="text-btn" id="copyPrompt">Copy prompt ⧉</button></div></div>
+    </section>
+
+    <section class="view" id="view-documents">
+      <div class="page-head"><div><div class="eyebrow"><i></i> FILE WORKSPACE</div><h1>My <span>Documents</span></h1><p class="muted">Fayllaringizni shu demo workspace ichida boshqaring.</p></div><label class="primary-btn upload-label">＋ Upload files<input type="file" id="fileUpload" multiple hidden></label></div>
+      <div class="panel document-panel"><div class="panel-head"><div><h3>Recent files</h3><p>Tanlangan fayllar ro‘yxati</p></div><span id="fileCount" class="live">0 FILES</span></div><div id="fileList" class="file-list"><div class="empty-state"><span>▣</span><b>No documents yet</b><p>Fayl yuklash tugmasi orqali hujjat tanlang.</p></div></div></div>
+    </section>
+
+    <section class="view" id="view-analytics">
+      <div class="page-head"><div><div class="eyebrow"><i></i> WORKSPACE INSIGHTS</div><h1>Your <span>Analytics</span></h1><p class="muted">Faolligingiz va vazifalaringiz bo‘yicha umumiy ko‘rsatkichlar.</p></div></div>
+      <div class="stats-grid"><div class="stat"><small>TOTAL TASKS</small><b id="analyticsTotal">0</b><span>Created tasks</span></div><div class="stat"><small>COMPLETION RATE</small><b id="analyticsRate">0%</b><span>Task progress</span></div><div class="stat"><small>SAVED NOTES</small><b id="analyticsNotes">0</b><span>Your knowledge base</span></div></div>
+      <div class="panel analytics-panel"><div class="panel-head"><div><h3>Productivity overview</h3><p>Vazifalar bajarilishi</p></div><span class="live">YOUR DATA</span></div><div class="chart"><div class="chart-col"><i style="height:24%"></i><span>Mon</span></div><div class="chart-col"><i style="height:42%"></i><span>Tue</span></div><div class="chart-col"><i style="height:34%"></i><span>Wed</span></div><div class="chart-col"><i style="height:65%"></i><span>Thu</span></div><div class="chart-col"><i style="height:48%"></i><span>Fri</span></div><div class="chart-col"><i style="height:82%"></i><span>Sat</span></div><div class="chart-col"><i style="height:56%"></i><span>Sun</span></div></div><small class="chart-note">Illustrative weekly activity · Your task statistics update automatically.</small></div>
+    </section>
+
+    <section class="view" id="view-settings">
+      <div class="page-head"><div><div class="eyebrow"><i></i> PERSONALIZE YOUR SPACE</div><h1>Workspace <span>Settings</span></h1><p class="muted">Ish maydoningiz ko‘rinishini moslashtiring.</p></div></div>
+      <div class="panel settings"><div class="setting"><div><b>Appearance</b><p>Dark va light ko‘rinish o‘rtasida tanlang.</p></div><button class="secondary-btn" id="settingsTheme">Toggle theme ☼</button></div><div class="setting"><div><b>Workspace name</b><p>Shaxsiy ish maydoningiz nomi.</p></div><input id="workspaceName" value="Personal workspace"></div><div class="setting"><div><b>Local data</b><p>Demo ma’lumotlari ushbu brauzerda saqlanadi.</p></div><button class="danger-btn" id="clearData">Clear local data</button></div><div class="setting"><div><b>About AI Nexus</b><p>Premium interface prototype · Frontend demo.</p></div><span class="version">VERSION 1.0.0</span></div></div>
+    </section>
+    <footer class="footer"><span>© 2026 AI NEXUS. Built for ideas without limits.</span><span>Made with <b>✦</b> intelligence</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
